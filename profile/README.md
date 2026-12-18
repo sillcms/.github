@@ -36,8 +36,8 @@ docker compose --profile app up -d --build
 
 See the [quick start](https://github.com/sillcms/sill#quick-start) for running it from source.
 
-> [!WARNING]
-> Sill is early and not ready for production yet. The API can still change without notice.
+> [!NOTE]
+> Sill is in early development. Breaking API changes follow the [versioning policy](https://github.com/sillcms/sill/blob/main/docs/api/versioning.md): they ship in a new API version, the old one stays available for at least six months, and the [upgrade notes](https://github.com/sillcms/sill/blob/main/docs/api/upgrading.md) cover each migration.
 
 ### Contributing
 

@@ -10,7 +10,7 @@
 
 ---
 
-Sill is a CMS in the spirit of WordPress, rebuilt from scratch. The Go binary is the public front door, with a built-in page cache. Every page carries cache tags, and a publish purges only the tags it touched, so nothing rebuilds and every other page stays cached.
+In Sill, the Go binary is the public front door, with a built-in page cache. Every page carries cache tags, and a publish purges only the tags it touched, so nothing rebuilds and every other page stays cached.
 
 - **No rebuilds on publish.** Tag-based purge, ETags and stale-if-error. Cached pages keep serving if the renderer is down. Prefer static files? Set `SITE_RENDER_MODE=static`.
 - **A small attack surface.** The renderer and the admin API are private. The front door serves only GET and HEAD, and no plugin code runs between visitors and the database.
